@@ -1,5 +1,7 @@
 # Network Programming: HTTP Server Processing Comparison
 
+> **Project created:** 2024-05-28 (original repository creation date)
+
 This project is a small network-programming experiment comparing Python HTTP servers implemented with **process-based** and **thread-based** request handling, with both plain HTTP and HTTPS variants.
 
 ## Purpose
